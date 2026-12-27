@@ -1,0 +1,11 @@
+{
+  "name": "please-hold-for-the-moon",
+  "private": true,
+  "description": "A surreal switchboard puzzle game with nine sleeping callers, four endings and a moon on hold.",
+  "repository": "github:dills122/please-hold-for-the-moon",
+  "homepage": "https://dills122.github.io/please-hold-for-the-moon/",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node --check build.cjs && npm run build && node check.cjs"
+  }
+}
