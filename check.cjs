@@ -13,4 +13,8 @@ for (const file of ['night.png', 'faces.png', 'visions0.png', 'visions1.png', 'h
   assert.ok(bytes.length && html.includes('data:' + type + ';base64,' + bytes.toString('base64')),
     'Missing embedded asset ' + file)
 }
-console.log('Checked the game script, four illustrations and soundtrack.')
+for (const file of ['NOTICE.md', 'LICENSE']) {
+  const notice = fs.readFileSync(file, 'utf8').replaceAll('-->', '-- >')
+  assert.ok(html.includes(file + '\n\n' + notice), 'Missing embedded notice for ' + file)
+}
+console.log('Checked the game script, four illustrations, soundtrack and license notices.')

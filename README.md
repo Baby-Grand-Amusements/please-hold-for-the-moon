@@ -1,6 +1,6 @@
 # Please Hold for the Moon
 
-**[Play in your browser](https://dills122.github.io/please-hold-for-the-moon/)** · [Deployment status](https://github.com/dills122/please-hold-for-the-moon/actions/workflows/pages.yml)
+**[Play in your browser](https://dills122.github.io/please-hold-for-the-moon/)** · [Download for offline play](https://github.com/dills122/please-hold-for-the-moon/releases/latest/download/please-hold-for-the-moon.html) · [Deployment status](https://github.com/dills122/please-hold-for-the-moon/actions/workflows/pages.yml)
 
 Nine callers. Four endings. One old telephone exchange that would rather you stayed.
 
@@ -33,7 +33,11 @@ Choose **Redial** after an ending to try another connection. A fresh shift start
 
 On a phone, turn the screen sideways. The menu has separate music and effects controls. The game respects the browser’s reduced motion setting. When local storage is available, the game remembers your opening choice, shift count, volume settings and endings in that browser.
 
-## Build and play offline
+## Play offline
+
+Download [please-hold-for-the-moon.html](https://github.com/dills122/please-hold-for-the-moon/releases/latest/download/please-hold-for-the-moon.html) and open it directly in a modern browser. The single file includes all nine calls, four endings, artwork, music and license notices. An offline copy may have its own saved progress.
+
+## Build from source
 
 Use Node.js 22. The project includes all the artwork, music and scripts. No server, API keys or package downloads are required.
 
@@ -48,8 +52,10 @@ Open **dist/index.html** in a browser. You can copy that single file anywhere to
 - `src/index.html` and `src/style.css` define the desk, menus and switchboard.
 - `src/play.js` handles the calls, controls, sound and endings.
 - `src/haunt.js` and `src/haunt.css` handle the window scenes, interactive effects and passenger puzzle.
-- `build.cjs` embeds the source and media in a single HTML file. `check.cjs` checks the assembled script and assets.
+- `build.cjs` embeds the source and media in a single HTML file. `check.cjs` checks the assembled script, assets and license notices.
 
 [GitHub Actions](.github/workflows/pages.yml) checks pull requests to `main`. Pushes to `main` and manual runs from that branch also deploy `dist/` to GitHub Pages.
 
-See [NOTICE.md](NOTICE.md) for artwork and music credits and reuse information.
+## License and credits
+
+The [MIT license](LICENSE) covers the original game code and build scripts. **Artwork, character designs, screenshots, music, story and dialogue are excluded.** See [NOTICE.md](NOTICE.md) for details and credits.

@@ -1,6 +1,8 @@
 {
   "name": "please-hold-for-the-moon",
+  "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "A surreal switchboard puzzle game with nine sleeping callers, four endings and a moon on hold.",
   "repository": "github:dills122/please-hold-for-the-moon",
   "homepage": "https://dills122.github.io/please-hold-for-the-moon/",
