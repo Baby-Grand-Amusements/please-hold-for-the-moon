@@ -1,10 +1,10 @@
 # Please Hold for the Moon
 
-**[Play in your browser](https://dills122.github.io/please-hold-for-the-moon/)** · [Download for offline play](https://github.com/dills122/please-hold-for-the-moon/releases/latest/download/please-hold-for-the-moon.html) · [Deployment status](https://github.com/dills122/please-hold-for-the-moon/actions/workflows/pages.yml)
+**[Play in your browser](https://baby-grand-amusements.github.io/please-hold-for-the-moon/)** · [Download for offline play](https://github.com/dills122/please-hold-for-the-moon/releases/latest/download/please-hold-for-the-moon.html) · [Deployment status](https://github.com/dills122/please-hold-for-the-moon/actions/workflows/pages.yml)
 
 Nine callers. Four endings. One old telephone exchange that would rather you stayed.
 
-[![A whale floats over the city while fish swim between the sockets of the night switchboard](docs/the-lodger.png)](https://dills122.github.io/please-hold-for-the-moon/)
+[![A whale floats over the city while fish swim between the sockets of the night switchboard](docs/the-lodger.png)](https://baby-grand-amusements.github.io/please-hold-for-the-moon/)
 
 You’re the night operator for a city of sleeping people. Your first caller is a whale in a suit. He wants to hear the sea. Later in the shift you’ll have to find a number for Yesterday.
 
